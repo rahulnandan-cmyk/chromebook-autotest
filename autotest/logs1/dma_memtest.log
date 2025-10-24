@@ -1,0 +1,36 @@
+17:39:42 INFO | Writing results to /home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/results/default
+17:39:42 INFO | Could not symlink init scripts (lack of permissions)
+17:39:43 INFO | START	----	----	timestamp=1745842183	localtime=Apr 28 17:39:43	
+17:39:43 INFO | 	START	dma_memtest	dma_memtest	timestamp=1745842183	localtime=Apr 28 17:39:43	
+17:39:43 ERROR| child process failed
+17:39:43 INFO | 		ERROR	dma_memtest	dma_memtest	timestamp=1745842183	localtime=Apr 28 17:39:43	dma_memtest: test does not exist
+17:39:43 INFO | 	END ERROR	dma_memtest	dma_memtest	timestamp=1745842183	localtime=Apr 28 17:39:43	
+17:39:43 CRITI| JOB ERROR (autotest bug?): 'No key steps in namespace client'
+Traceback (most recent call last):
+  File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/job.py", line 1265, in runjob
+    myjob.step_engine()
+  File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/job.py", line 1136, in step_engine
+    while len(self._state.get('client', 'steps')) > 0:
+  File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/shared/base_job.py", line 171, in wrapped_method
+    return method(self, *args, **dargs)
+  File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/shared/base_job.py", line 197, in wrapped_method
+    return method(self, *args, **dargs)
+  File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/shared/base_job.py", line 380, in get
+    raise KeyError('No key %s in namespace %s' % (name, namespace))
+KeyError: 'No key steps in namespace client'
+
+17:39:43 INFO | END ABORT	----	----	timestamp=1745842183	localtime=Apr 28 17:39:43	'No key steps in namespace client'
+  Traceback (most recent call last):
+    File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/job.py", line 1265, in runjob
+      myjob.step_engine()
+    File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/job.py", line 1136, in step_engine
+      while len(self._state.get('client', 'steps')) > 0:
+    File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/shared/base_job.py", line 171, in wrapped_method
+      return method(self, *args, **dargs)
+    File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/shared/base_job.py", line 197, in wrapped_method
+      return method(self, *args, **dargs)
+    File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/shared/base_job.py", line 380, in get
+      raise KeyError('No key %s in namespace %s' % (name, namespace))
+  KeyError: 'No key steps in namespace client'
+  
+17:39:43 ERROR| Error writing job HTML report: 'start'

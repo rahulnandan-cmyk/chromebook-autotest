@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Remote Autotest Report - 20250506_142647</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        table { border-collapse: collapse; width: 80%; margin: 20px auto; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+        th { background-color: #f2f2f2; }
+        tr:nth-child(even){background-color: #f9f9f9;}
+        a { text-decoration: none; color: #0066cc; }
+        a:hover { text-decoration: underline; }
+        .pass { color: green; }
+        .fail { color: red; }
+        .skipped { color: orange; }
+        .log-link { font-family: monospace; }
+    </style>
+</head>
+<body>
+    <h2 style="text-align:center;">Remote Autotest Report - 20250506_142647</h2>
+    <table>
+        <tr>
+            <th>Test Name</th>
+            <th>Status</th>
+            <th>Duration (s)</th>
+            <th>Log File</th>
+        </tr>
+        <tr>
+            <td>dbt2</td>
+            <td class="pass">PASS</td>
+            <td>4.49</td>
+            <td><a href="../logs/dbt2.log" class="log-link">View Log</a></td>
+        </tr>
+        <tr>
+            <td>deps</td>
+            <td class="skipped">SKIPPED</td>
+            <td>0.70</td>
+            <td><a href="../logs/deps.log" class="log-link">View Log</a></td>
+        </tr>
+        <tr>
+            <td>disktest</td>
+            <td class="pass">PASS</td>
+            <td>106.07</td>
+            <td><a href="../logs/disktest.log" class="log-link">View Log</a></td>
+        </tr>
+        <tr>
+            <td>dma_memtest</td>
+            <td class="pass">PASS</td>
+            <td>5.32</td>
+            <td><a href="../logs/dma_memtest.log" class="log-link">View Log</a></td>
+        </tr>
+        <tr>
+            <td>docker</td>
+            <td class="skipped">SKIPPED</td>
+            <td>1.40</td>
+            <td><a href="../logs/docker.log" class="log-link">View Log</a></td>
+        </tr>
+        <tr>
+            <td>ebizzy</td>
+            <td class="pass">PASS</td>
+            <td>5.40</td>
+            <td><a href="../logs/ebizzy.log" class="log-link">View Log</a></td>
+        </tr>
+        <tr>
+            <td>fsdev</td>
+            <td class="fail">FAIL(code 1)</td>
+            <td>4.95</td>
+            <td><a href="../logs/fsdev.log" class="log-link">View Log</a></td>
+        </tr>
+        <tr>
+            <td>New folder</td>
+            <td class="skipped">SKIPPED</td>
+            <td>1.25</td>
+            <td><a href="../logs/New folder.log" class="log-link">View Log</a></td>
+        </tr>
+    </table>
+    <p style="text-align:center;">
+        Total Execution Time: 129.57 seconds  |
+        <a href="file:///home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/logs">Open Logs Directory</a>
+    </p>
+</body>
+</html>

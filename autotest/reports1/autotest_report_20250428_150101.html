@@ -1,0 +1,45 @@
+
+            <!DOCTYPE html>
+            <html>
+            <head>
+                <title>Autotest Report</title>
+                <style>
+                    body { font-family: Arial, sans-serif; margin: 20px; }
+                    h1, h2 { color: #333; }
+                    table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+                    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                    th { background-color: #f2f2f2; }
+                    .pass { color: green; font-weight: bold; }
+                    .fail { color: red; font-weight: bold; }
+                    .warn { color: orange; font-weight: bold; }
+                    .details { display: none; background-color: #f9f9f9; padding: 10px; margin: 5px 0; }
+                    .test-row { cursor: pointer; }
+                    .summary { margin-bottom: 20px; padding: 10px; background-color: #e9f7ef; border-radius: 5px; }
+                </style>
+                <script>
+                    function toggleDetails(id) {
+                        var details = document.getElementById('details-' + id);
+                        if (details.style.display === 'none' || details.style.display === '') {
+                            details.style.display = 'block';
+                        } else {
+                            details.style.display = 'none';
+                        }
+                    }
+                </script>
+            </head>
+            <body>
+            <h1>Autotest Report - 20250428_150101</h1>
+<div class='summary'><h2>Summary</h2><p>Total Tests: 5</p><p>Passed: 4 | Failed: 0 | Skipped: 1 | Errors: 0</p></div><table>
+<tr><th>Test Name</th><th>Status</th><th>Duration (s)</th><th>Start Time</th><th>End Time</th></tr>
+<tr class='test-row' onclick='toggleDetails(0)'><td>dbt2</td><td class='pass'>✅ PASS</td><td>2.86</td><td>2025-04-28 15:00:22</td><td>2025-04-28 15:00:25</td></tr>
+<tr><td colspan='5'><div id='details-0' class='details'><p><strong>Log File:</strong> /home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/logs/dbt2.log</p></div></td></tr>
+<tr class='test-row' onclick='toggleDetails(1)'><td>disktest</td><td class='pass'>✅ PASS</td><td>2.86</td><td>2025-04-28 15:00:31</td><td>2025-04-28 15:00:33</td></tr>
+<tr><td colspan='5'><div id='details-1' class='details'><p><strong>Log File:</strong> /home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/logs/disktest.log</p></div></td></tr>
+<tr class='test-row' onclick='toggleDetails(2)'><td>dma_memtest</td><td class='pass'>✅ PASS</td><td>2.77</td><td>2025-04-28 15:00:38</td><td>2025-04-28 15:00:41</td></tr>
+<tr><td colspan='5'><div id='details-2' class='details'><p><strong>Log File:</strong> /home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/logs/dma_memtest.log</p></div></td></tr>
+<tr class='test-row' onclick='toggleDetails(3)'><td>docker</td><td class='warn'>⚠️ SKIPPED</td><td>1.23</td><td>2025-04-28 15:00:44</td><td>2025-04-28 15:00:45</td></tr>
+<tr><td colspan='5'><div id='details-3' class='details'><p><strong>Log File:</strong> /home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/logs/docker.log</p></div></td></tr>
+<tr class='test-row' onclick='toggleDetails(4)'><td>ebizzy</td><td class='pass'>✅ PASS</td><td>3.07</td><td>2025-04-28 15:00:45</td><td>2025-04-28 15:00:48</td></tr>
+<tr><td colspan='5'><div id='details-4' class='details'><p><strong>Log File:</strong> /home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/logs/ebizzy.log</p></div></td></tr>
+</table>
+</body></html>

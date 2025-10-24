@@ -1,0 +1,17 @@
+17:11:39 INFO | Writing results to /home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/client/results/default
+17:11:39 CRITI| JOB ERROR (autotest bug?): [Errno 13] Permission denied: '/home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/client/tmp/control'
+Traceback (most recent call last):
+  File "/home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/client/job.py", line 1260, in runjob
+    myjob = job(control=control, drop_caches=drop_caches, options=options)
+  File "/home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/client/job.py", line 120, in __init__
+    self._pre_record_init(control, options)
+  File "/home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/client/job.py", line 200, in _pre_record_init
+    self.harness = harness.select(_harness, self, _harness_args)
+  File "/home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/client/harness.py", line 93, in select
+    harness_instance = getattr(harness_module, harness_name)(job, harness_args)
+  File "/home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/client/harness_standalone.py", line 43, in __init__
+    shutil.copyfile(src, dest)
+  File "/usr/lib/python2.7/shutil.py", line 97, in copyfile
+    with open(dst, 'wb') as fdst:
+IOError: [Errno 13] Permission denied: '/home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/client/tmp/control'
+

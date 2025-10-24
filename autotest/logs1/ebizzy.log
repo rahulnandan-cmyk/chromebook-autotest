@@ -1,0 +1,9 @@
+17:39:43 INFO | Writing results to /home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/results/default
+17:39:43 INFO | Could not symlink init scripts (lack of permissions)
+17:39:43 INFO | START	----	----	timestamp=1745842183	localtime=Apr 28 17:39:43	
+17:39:43 INFO | 	START	ebizzy	ebizzy	timestamp=1745842183	localtime=Apr 28 17:39:43	
+17:39:43 ERROR| child process failed
+17:39:43 INFO | 		ERROR	ebizzy	ebizzy	timestamp=1745842183	localtime=Apr 28 17:39:43	ebizzy: test does not exist
+17:39:43 INFO | 	END ERROR	ebizzy	ebizzy	timestamp=1745842183	localtime=Apr 28 17:39:43	
+17:39:43 INFO | END GOOD	----	----	timestamp=1745842183	localtime=Apr 28 17:39:43	
+17:39:43 INFO | Report successfully generated at /home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/results/default/job_report.html

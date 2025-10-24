@@ -1,0 +1,92 @@
+import os
+import subprocess
+from datetime import datetime
+from autotest.client import job
+
+# == START TIME ==
+global_start_time = datetime.now()
+
+# === PATHS ===
+# Base path
+PROJECT_ROOT = os.path.join(os.path.expanduser("~/chromebook/chromebookFramework_V0_0_3"))
+
+# Directory paths
+AUTOTEST_ROOT = os.path.join(PROJECT_ROOT, "autotest")
+AUTOTEST_CLIENT_DIR = os.path.join(AUTOTEST_ROOT, "client")
+AUTOTEST_LOCAL = os.path.join(AUTOTEST_CLIENT_DIR, "autotest-local")
+TESTS_ROOT = os.path.join(AUTOTEST_CLIENT_DIR, "tests", "autotest-client-tests-master")
+RESULT_DIR = os.path.join(AUTOTEST_CLIENT_DIR, "results", "default")
+LOG_DIR = os.path.join(AUTOTEST_ROOT, "logs")
+
+# == PREP ===
+os.makedirs(LOG_DIR, exist_ok=True)
+results = []  # This will hold tuples of (test_name, status, duration)
+
+print(f"Running Autotest from: {TESTS_ROOT}")
+print("=" * 60)
+
+# === RUN TESTS ====
+# Iterate through each test folder
+for folder in sorted(os.listdir(TESTS_ROOT)):
+    test_path = os.path.join(TESTS_ROOT, folder)
+    control_path = os.path.join(test_path, "control")
+
+    # Skip non-folders or missing control files
+    if not os.path.isdir(test_path):
+        continue
+    if not os.path.isfile(control_path):
+        print(f"[skipped] {folder} - No control file")
+        results.append((folder, "SKIPPED", 0))
+        continue
+
+    print(f"[Running] {folder}...")
+    log_file = os.path.join(LOG_DIR, f"{folder}.log")
+
+    # Record start time for this test
+    test_start = datetime.now()
+    try:
+        with open(log_file, "w") as log:
+            ret = subprocess.run(
+                ["python2.7", AUTOTEST_LOCAL, control_path],
+                cwd=AUTOTEST_CLIENT_DIR,
+                stdout=log,
+                stderr=subprocess.STDOUT,
+                timeout=300  # Timeout after 5 minutes per test
+            )
+        status = "PASS" if ret.returncode == 0 else f"FAIL(code {ret.returncode})"
+    except subprocess.TimeoutExpired:
+        status = "TIMEOUT"
+    except Exception as e:
+        status = f"ERROR({e})"
+    # Record end time for this test
+    test_end = datetime.now()
+    duration = (test_end - test_start).total_seconds()
+
+    results.append((folder, status, duration))
+
+# === INTEGRATE INBUILT AUTOTEST REPORT ===
+# Using autotest framework's inbuilt job reporting
+job_result = job.create_job(RESULT_DIR)  # Create job instance
+job_result.add_tests(results)  # Add test results
+job_result.generate_html_report()  # Generate the HTML report with the built-in function
+
+# === TEST SUMMARY ===
+timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
+report_path = os.path.join(LOG_DIR, f"summary_{timestamp}.txt")
+with open(report_path, "w") as report:
+    for test, status in results:
+        report.write(f"{test}: {status}\n")
+
+print("\nAll tests completed. Summary:")
+for test, status, duration in results:
+    print(f"{test:30s}: {status:15s} | {duration:.2f}s")
+
+print(f"\nDetailed logs directory: {LOG_DIR}")
+print(f"Summary saved to: {report_path}")
+
+# === OPEN HTML REPORT ===
+html_report_path = os.path.join(RESULT_DIR, "report.html")  # Path to inbuilt HTML report
+try:
+    subprocess.run(["xdg-open", html_report_path], check=False)
+except Exception as e:
+    print(f"Failed to open HTML report: {e}")

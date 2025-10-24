@@ -1,0 +1,26 @@
+17:39:42 INFO | Writing results to /home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/results/default
+17:39:42 INFO | Could not symlink init scripts (lack of permissions)
+17:39:42 INFO | Not logging /proc/partitions (lack of permissions)
+17:39:42 INFO | post-reboot sysinfo error:
+17:39:42 INFO | Traceback (most recent call last):
+17:39:42 INFO |   File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/shared/log.py", line 74, in decorated_func
+17:39:42 INFO |     fn(*args, **dargs)
+17:39:42 INFO |   File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/base_sysinfo.py", line 251, in log_per_reboot_data
+17:39:42 INFO |     log.run(logdir)
+17:39:42 INFO |   File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/base_sysinfo.py", line 134, in run
+17:39:42 INFO |     stdout = open(logf_path, "w")
+17:39:42 INFO | IOError: [Errno 2] No such file or directory: '/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/results/default/sysinfo/boot.0/hostname'
+17:39:42 INFO | 		START	----	----	timestamp=1745842182	localtime=Apr 28 17:39:42	
+17:39:42 INFO | 			START	disktest	disktest	timestamp=1745842182	localtime=Apr 28 17:39:42	
+17:39:42 ERROR| child process failed
+17:39:42 INFO | 				ERROR	disktest	disktest	timestamp=1745842182	localtime=Apr 28 17:39:42	disktest: test does not exist
+17:39:42 INFO | 			END ERROR	disktest	disktest	timestamp=1745842182	localtime=Apr 28 17:39:42	
+17:39:42 INFO | 		END GOOD	----	----	timestamp=1745842182	localtime=Apr 28 17:39:42	
+17:39:42 ERROR| Traceback (most recent call last):
+17:39:42 ERROR|   File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/autotest-local", line 14, in <module>
+17:39:42 ERROR|     app.main()
+17:39:42 ERROR|   File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/autotest_local.py", line 77, in main
+17:39:42 ERROR|     job.runjob(os.path.realpath(self.args[0]), drop_caches, self.options)
+17:39:42 ERROR|   File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/job.py", line 1300, in runjob
+17:39:42 ERROR|     assert myjob._record_indent == 0
+17:39:42 ERROR| AssertionError

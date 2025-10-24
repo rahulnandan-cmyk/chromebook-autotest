@@ -1,0 +1,8 @@
+venv/
+vir_env/
+logs/
+results/
+*.zip
+*.deb
+__pycache__/
+*.pyc

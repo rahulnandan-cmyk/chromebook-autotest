@@ -1,0 +1,5 @@
+DUT_A:
+    hostname: "172.24.135.181"
+    username: "suriyaa"
+    password: "test@123"
+    port: 1088

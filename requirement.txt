@@ -1,0 +1,7 @@
+pytest==8.3.4
+pyudev==0.24.3
+paramiko===3.5.0
+paramiko-expect==0.3.5
+PyYAML==6.0.2
+allure-pytest==2.13.5
+selenium==4.28.1

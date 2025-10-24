@@ -1,0 +1,12 @@
+AUTHOR = "Rahul"
+TIME = "SHORT"
+NAME = "Sleep Test"
+TEST_TYPE = "client"
+TEST_CLASS = "Utility"
+TEST_CATEGORY = "Functional"
+
+DOC = """
+A dummy test that sleeps for 5 seconds.
+"""
+
+job.run_test('sleep_test')

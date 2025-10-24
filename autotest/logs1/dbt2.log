@@ -1,0 +1,26 @@
+17:39:42 INFO | Writing results to /home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/results/default
+17:39:42 INFO | Could not symlink init scripts (lack of permissions)
+17:39:42 INFO | post-reboot sysinfo error:
+17:39:42 INFO | Traceback (most recent call last):
+17:39:42 INFO |   File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/shared/log.py", line 74, in decorated_func
+17:39:42 INFO |     fn(*args, **dargs)
+17:39:42 INFO |   File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/base_sysinfo.py", line 251, in log_per_reboot_data
+17:39:42 INFO |     log.run(logdir)
+17:39:42 INFO |   File "/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/base_sysinfo.py", line 134, in run
+17:39:42 INFO |     stdout = open(logf_path, "w")
+17:39:42 INFO | IOError: [Errno 2] No such file or directory: '/home/suriyaa/rahul/chromebookFramework_V0_0_3/autotest/client/results/default/sysinfo/lspci_-vvnn'
+17:39:42 INFO | START	----	----	timestamp=1745842182	localtime=Apr 28 17:39:42	
+17:39:42 INFO | 	START	dbt2.pgsql	dbt2.pgsql	timestamp=1745842182	localtime=Apr 28 17:39:42	
+17:39:42 ERROR| child process failed
+17:39:42 INFO | 				ERROR	dbt2.pgsql	dbt2.pgsql	timestamp=1745842182	localtime=Apr 28 17:39:42	dbt2: test does not exist
+17:39:42 INFO | 			END ERROR	dbt2.pgsql	dbt2.pgsql	timestamp=1745842182	localtime=Apr 28 17:39:42	
+17:39:42 INFO | 			START	dbt2.pgpool	dbt2.pgpool	timestamp=1745842182	localtime=Apr 28 17:39:42	
+17:39:42 ERROR| child process failed
+17:39:42 INFO | 		ERROR	dbt2.pgpool	dbt2.pgpool	timestamp=1745842182	localtime=Apr 28 17:39:42	dbt2: test does not exist
+17:39:42 INFO | 	END ERROR	dbt2.pgpool	dbt2.pgpool	timestamp=1745842182	localtime=Apr 28 17:39:42	
+17:39:42 INFO | 	START	dbt2.mysql	dbt2.mysql	timestamp=1745842182	localtime=Apr 28 17:39:42	
+17:39:42 ERROR| child process failed
+17:39:42 INFO | 		ERROR	dbt2.mysql	dbt2.mysql	timestamp=1745842182	localtime=Apr 28 17:39:42	dbt2: test does not exist
+17:39:42 INFO | 	END ERROR	dbt2.mysql	dbt2.mysql	timestamp=1745842182	localtime=Apr 28 17:39:42	
+17:39:42 INFO | END GOOD	----	----	timestamp=1745842182	localtime=Apr 28 17:39:42	
+17:39:42 ERROR| Error writing job HTML report: 'start'

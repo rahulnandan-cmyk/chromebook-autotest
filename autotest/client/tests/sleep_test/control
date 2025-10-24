@@ -1,0 +1,15 @@
+AUTHOR = "Rahul"
+NAME = "Sleep Test"
+TIME = "SHORT"
+TEST_TYPE = "client"
+TEST_CLASS = "Utility"
+TEST_CATEGORY = "Functional"
+
+DOC = """
+A simple test that sleeps for a few seconds to simulate a dummy test.
+"""
+
+def run_sleep_test():
+    job.run_test('sleep_test')
+
+run_sleep_test()

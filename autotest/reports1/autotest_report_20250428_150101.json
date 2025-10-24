@@ -1,0 +1,46 @@
+[
+  {
+    "test_name": "dbt2",
+    "status": "\u2705 PASS",
+    "start_time": "2025-04-28 15:00:22",
+    "end_time": "2025-04-28 15:00:25",
+    "duration": 2.859565,
+    "log_file": "/home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/logs/dbt2.log",
+    "subtests": []
+  },
+  {
+    "test_name": "disktest",
+    "status": "\u2705 PASS",
+    "start_time": "2025-04-28 15:00:31",
+    "end_time": "2025-04-28 15:00:33",
+    "duration": 2.861907,
+    "log_file": "/home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/logs/disktest.log",
+    "subtests": []
+  },
+  {
+    "test_name": "dma_memtest",
+    "status": "\u2705 PASS",
+    "start_time": "2025-04-28 15:00:38",
+    "end_time": "2025-04-28 15:00:41",
+    "duration": 2.769897,
+    "log_file": "/home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/logs/dma_memtest.log",
+    "subtests": []
+  },
+  {
+    "test_name": "docker",
+    "status": "\u26a0\ufe0f SKIPPED",
+    "start_time": "2025-04-28 15:00:44",
+    "end_time": "2025-04-28 15:00:45",
+    "duration": 1.227826,
+    "log_file": "/home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/logs/docker.log"
+  },
+  {
+    "test_name": "ebizzy",
+    "status": "\u2705 PASS",
+    "start_time": "2025-04-28 15:00:45",
+    "end_time": "2025-04-28 15:00:48",
+    "duration": 3.067391,
+    "log_file": "/home/vvdn/chromebook/chromebookFramework_V0_0_3/autotest/logs/ebizzy.log",
+    "subtests": []
+  }
+]

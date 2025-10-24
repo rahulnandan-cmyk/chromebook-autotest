@@ -1,0 +1,1 @@
+autotest-client-tests-master/README.rst
